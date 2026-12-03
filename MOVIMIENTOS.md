@@ -1,25 +1,25 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-02 05:55 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-03 10:16 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.490,60** el 2026-12-02. Variación en 30 días: 9,66%; en un año: -7,76%. Rango de 52 semanas: $3.048 a $3.875.
+**$3.468,37** el 2026-12-03. Variación en 30 días: 8,97%; en un año: -9,15%. Rango de 52 semanas: $3.048 a $3.875.
 
 ## Tasa de usura (consumo y ordinario)
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-11-27)
+## CDT: mejores tasas (últimos 7 días al 2026-12-01)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 9,56% | −0,21 p.p. | 9,87% | Banco Davivienda |
-| 60 días | 9,61% | +0,15 p.p. | 9,80% | Banco Davivienda |
-| 90 días | 10,64% | −0,06 p.p. | 12,41% | Mibanco |
-| 180 días | 11,43% | +0,25 p.p. | 12,78% | Itaú |
-| 360 días | 12,31% | −0,28 p.p. | 13,42% | Koa CF |
-| Más de 360 días | 12,69% | −0,25 p.p. | 13,45% | GM Financial Colombia S.A. CF |
+| 30 días | 9,78% | +0,11 p.p. | 11,05% | BBVA Colombia |
+| 60 días | 9,60% | +0,09 p.p. | 10,44% | BBVA Colombia |
+| 90 días | 10,77% | −0,04 p.p. | 12,43% | Financiera De Desarrollo Nacional |
+| 180 días | 11,34% | +0,33 p.p. | 12,77% | Itaú |
+| 360 días | 12,50% | +0,03 p.p. | 13,48% | Koa CF |
+| Más de 360 días | 13,09% | +0,15 p.p. | 13,43% | Coltefinanciera |
 
 ## Crédito de consumo (semana al 2026-11-20)
 
@@ -39,7 +39,7 @@ _Actualizado: 2026-12-02 05:55 (hora Colombia). Fuente: Superintendencia Financi
 - **Tuya**, Consumo de bajo monto: 63,86% (+4,06 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos ≤ 2 SMMLV\): 17,71% (+3,81 p.p.)
 - **Banco Davivienda**, Consumo de bajo monto: 54,55% (+3,27 p.p.)
-- **Nequi CF**, Consumo de bajo monto: 45,31% (+2,27 p.p.)
+- **Banco Caja Social**, CDT 360 días: 12,49% (+2,49 p.p.)
 
 ## Mayores bajadas (4 semanas)
 
