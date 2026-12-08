@@ -1,25 +1,25 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-06 23:19 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-07 20:59 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.523,12** el 2026-12-05. Variación en 30 días: 9,37%; en un año: -6,25%. Rango de 52 semanas: $3.048 a $3.875.
+**$3.490,52** el 2026-12-08. Variación en 30 días: 7,80%; en un año: -8,86%. Rango de 52 semanas: $3.048 a $3.875.
 
 ## Tasa de usura (consumo y ordinario)
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-02)
+## CDT: mejores tasas (últimos 7 días al 2026-12-04)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 9,77% | +0,14 p.p. | 11,04% | BBVA Colombia |
-| 60 días | 9,69% | +0,11 p.p. | 11,29% | Banco de Occidente |
-| 90 días | 10,81% | −0,01 p.p. | 12,49% | Mibanco |
-| 180 días | 11,30% | −0,07 p.p. | 12,77% | Itaú |
-| 360 días | 12,60% | +0,30 p.p. | 13,48% | Koa CF |
-| Más de 360 días | 12,77% | −0,19 p.p. | 13,47% | Bancolombia |
+| 30 días | 9,75% | +0,26 p.p. | 11,05% | BBVA Colombia |
+| 60 días | 9,60% | −0,13 p.p. | 10,97% | Banco de Occidente |
+| 90 días | 10,88% | +0,07 p.p. | 12,43% | Financiera De Desarrollo Nacional |
+| 180 días | 11,20% | −0,22 p.p. | 12,75% | Mibanco |
+| 360 días | 12,77% | +0,64 p.p. | 13,69% | RCI Colombia |
+| Más de 360 días | 13,03% | −0,02 p.p. | 13,75% | Bancolombia |
 
 ## Crédito de consumo (semana al 2026-11-27)
 
@@ -38,8 +38,8 @@ _Actualizado: 2026-12-06 23:19 (hora Colombia). Fuente: Superintendencia Financi
 - **Tuya**, Consumo de bajo monto: 64,39% (+5,24 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos ≤ 2 SMMLV\): 17,10% (+4,59 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 17,95% (+4,47 p.p.)
-- **AV Villas**, CDT 360 días: 12,06% (+2,80 p.p.)
-- **Banco Caja Social**, CDT 360 días: 12,46% (+2,40 p.p.)
+- **Nequi CF**, Consumo de bajo monto: 44,98% (+2,33 p.p.)
+- **Banco Caja Social**, CDT 360 días: 12,53% (+2,26 p.p.)
 
 ## Mayores bajadas (4 semanas)
 
