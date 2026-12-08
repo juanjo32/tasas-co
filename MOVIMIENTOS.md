@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-07 20:59 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-08 18:33 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -14,12 +14,12 @@ _Actualizado: 2026-12-07 20:59 (hora Colombia). Fuente: Superintendencia Financi
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 9,75% | +0,26 p.p. | 11,05% | BBVA Colombia |
-| 60 días | 9,60% | −0,13 p.p. | 10,97% | Banco de Occidente |
-| 90 días | 10,88% | +0,07 p.p. | 12,43% | Financiera De Desarrollo Nacional |
-| 180 días | 11,20% | −0,22 p.p. | 12,75% | Mibanco |
-| 360 días | 12,77% | +0,64 p.p. | 13,69% | RCI Colombia |
-| Más de 360 días | 13,03% | −0,02 p.p. | 13,75% | Bancolombia |
+| 30 días | 9,74% | +0,24 p.p. | 11,05% | BBVA Colombia |
+| 60 días | 9,61% | −0,12 p.p. | 10,88% | Banco de Occidente |
+| 90 días | 10,94% | +0,13 p.p. | 12,43% | Financiera De Desarrollo Nacional |
+| 180 días | 11,20% | −0,22 p.p. | 12,72% | Mibanco |
+| 360 días | 12,75% | +0,62 p.p. | 13,69% | RCI Colombia |
+| Más de 360 días | 13,08% | +0,03 p.p. | 13,95% | RCI Colombia |
 
 ## Crédito de consumo (semana al 2026-11-27)
 
@@ -38,8 +38,8 @@ _Actualizado: 2026-12-07 20:59 (hora Colombia). Fuente: Superintendencia Financi
 - **Tuya**, Consumo de bajo monto: 64,39% (+5,24 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos ≤ 2 SMMLV\): 17,10% (+4,59 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 17,95% (+4,47 p.p.)
+- **AV Villas**, CDT 90 días: 11,60% (+2,36 p.p.)
 - **Nequi CF**, Consumo de bajo monto: 44,98% (+2,33 p.p.)
-- **Banco Caja Social**, CDT 360 días: 12,53% (+2,26 p.p.)
 
 ## Mayores bajadas (4 semanas)
 
