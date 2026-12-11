@@ -1,25 +1,25 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-09 22:01 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-11 00:53 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.486,37** el 2026-12-10. Variación en 30 días: 6,62%; en un año: -9,71%. Rango de 52 semanas: $3.048 a $3.875.
+**$3.530,93** el 2026-12-11. Variación en 30 días: 7,09%; en un año: -8,39%. Rango de 52 semanas: $3.048 a $3.875.
 
 ## Tasa de usura (consumo y ordinario)
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-04)
+## CDT: mejores tasas (últimos 7 días al 2026-12-07)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 9,74% | +0,24 p.p. | 11,05% | BBVA Colombia |
-| 60 días | 9,61% | −0,12 p.p. | 10,88% | Banco de Occidente |
-| 90 días | 10,94% | +0,13 p.p. | 12,43% | Financiera De Desarrollo Nacional |
-| 180 días | 11,20% | −0,22 p.p. | 12,72% | Mibanco |
-| 360 días | 12,75% | +0,62 p.p. | 13,69% | RCI Colombia |
-| Más de 360 días | 13,08% | +0,03 p.p. | 13,95% | RCI Colombia |
+| 30 días | 9,62% | 0,00 p.p. | 9,92% | Banco de Bogotá |
+| 60 días | 9,53% | −0,12 p.p. | 10,87% | Banco de Occidente |
+| 90 días | 10,93% | +0,20 p.p. | 12,43% | Financiera De Desarrollo Nacional |
+| 180 días | 11,22% | −0,12 p.p. | 12,72% | Mibanco |
+| 360 días | 12,82% | +0,59 p.p. | 13,69% | RCI Colombia |
+| Más de 360 días | 13,06% | +0,02 p.p. | 13,95% | RCI Colombia |
 
 ## Crédito de consumo (semana al 2026-11-27)
 
@@ -38,7 +38,7 @@ _Actualizado: 2026-12-09 22:01 (hora Colombia). Fuente: Superintendencia Financi
 - **Tuya**, Consumo de bajo monto: 64,39% (+5,24 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos ≤ 2 SMMLV\): 17,10% (+4,59 p.p.)
 - **Banco Davivienda**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 17,95% (+4,47 p.p.)
-- **AV Villas**, CDT 90 días: 11,60% (+2,36 p.p.)
+- **AV Villas**, CDT 90 días: 11,63% (+2,53 p.p.)
 - **Nequi CF**, Consumo de bajo monto: 44,98% (+2,33 p.p.)
 
 ## Mayores bajadas (4 semanas)
