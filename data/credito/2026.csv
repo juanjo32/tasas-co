@@ -25257,3 +25257,533 @@ fecha,tipo_entidad,codigo_entidad,entidad,tipo_credito,producto,tasa_ea,monto,cr
 2026-11-27,Banco,1-7,Bancolombia,Vivienda,Vivienda empleados,4.91,2498130759.0,9
 2026-11-27,Institución oficial especial,22-2,Findeter,Vivienda,Vivienda empleados,1.61,209468025.0,2
 2026-11-27,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Vivienda empleados,0.0,557500000.0,2
+2026-12-04,Institución oficial especial,22-1,Bancoldex,Comercial especial,Comerciales especiales directos por la banca de segundo piso,14.8592,10400000000.0,4
+2026-12-04,Institución oficial especial,22-2,Findeter,Comercial especial,Comerciales especiales directos por la banca de segundo piso,13.6069,44779565878.0,8
+2026-12-04,Banco,1-7,Bancolombia,Comercial especial,Comerciales especiales establecidos mediante leyes,15.5076,5979405758.0,370
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Comerciales con recursos provenientes de redescuento,14.7646,11951597000.0,16
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Comercial ordinario,Comerciales con recursos provenientes de redescuento,18.36,20000000000.0,1
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Comerciales con recursos provenientes de redescuento,18.3994,11078056217.0,40
+2026-12-04,Banco,1-2,Banco Popular,Comercial ordinario,Comerciales con recursos provenientes de redescuento,14.7883,48523761900.0,4
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Comerciales con recursos provenientes de redescuento,14.9674,32256754946.46,31
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Comerciales con recursos provenientes de redescuento,15.9191,6441470461.0,22
+2026-12-04,Banco,1-43,Banagrario,Comercial ordinario,Comerciales con recursos provenientes de redescuento,20.6063,11376835995.0,137
+2026-12-04,Banco,1-54,Bancoomeva,Comercial ordinario,Comerciales con recursos provenientes de redescuento,14.89,300000000.0,1
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Comerciales con recursos provenientes de redescuento,14.22,32100000.0,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Comerciales con recursos provenientes de redescuento,16.9976,14911804330.0,65
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Comercial ordinario,Comerciales con recursos provenientes de redescuento,22.22,170000000.0,1
+2026-12-04,Cooperativa financiera,32-5,Confiar,Comercial ordinario,Comerciales con recursos provenientes de redescuento,27.1993,1526883818.0,2
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Construcción - financiación de proyectos viales en UVR,6.65,229798454223.0,1
+2026-12-04,Banco,1-43,Banagrario,Comercial ordinario,Construcción - financiación de proyectos viales en pesos,16.53,211845000.0,1
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Construcción - financiación de proyectos viales en pesos,21.121,465080000.0,3
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),15.0198,26896360782.0,15
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),13.053,12360000000.0,8
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),15.8615,8686000000.0,4
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),7.62,8000000000.0,1
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),9.0,3078000000.0,2
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),7.8055,21785738956.0,13
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),14.8592,13359245106.0,15
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),13.494,16715000000.0,13
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),13.22,5283170000.0,5
+2026-12-04,Cooperativa financiera,32-5,Confiar,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),17.65,5962588438.0,2
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),6.6641,4350000000.0,2
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),9.92,928000000.0,2
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),7.4252,42269622000.0,20
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),6.5,2633340000.0,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Empresarial en UVR,9.0,2595000000.0,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Empresarial en UVR,8.8976,1102450000.0,3
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Empresarial en pesos,14.7882,828064848449.0,3142
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Comercial ordinario,Empresarial en pesos,16.7884,3686000000.0,10
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Empresarial en pesos,15.9649,138521420082.0,197
+2026-12-04,Banco,1-2,Banco Popular,Comercial ordinario,Empresarial en pesos,14.3902,83485338694.0,18
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Empresarial en pesos,15.5451,90911040120.58,163
+2026-12-04,Banco,1-30,Banco Caja Social,Comercial ordinario,Empresarial en pesos,15.6912,13816329431.0,32
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Empresarial en pesos,19.4936,114613883833.0,895
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Empresarial en pesos,14.7885,11351800000.0,20
+2026-12-04,Banco,1-53,Banco W,Comercial ordinario,Empresarial en pesos,26.3815,407855012.2,6
+2026-12-04,Banco,1-54,Bancoomeva,Comercial ordinario,Empresarial en pesos,18.0947,63886851664.0,60
+2026-12-04,Banco,1-57,Banco Pichincha,Comercial ordinario,Empresarial en pesos,13.3988,83295000000.0,4
+2026-12-04,Banco,1-58,Coopcentral,Comercial ordinario,Empresarial en pesos,14.5507,20036600000.0,19
+2026-12-04,Banco,1-6,Itaú,Comercial ordinario,Empresarial en pesos,16.402,176611039186.55,795
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Comercial ordinario,Empresarial en pesos,25.5775,8633021000.0,177
+2026-12-04,Banco,1-62,Mibanco,Comercial ordinario,Empresarial en pesos,24.4459,1156038000.0,59
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Empresarial en pesos,16.9836,31746190800.0,64
+2026-12-04,Banco,1-67,Banco Unión,Comercial ordinario,Empresarial en pesos,19.64,200000000.0,2
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Empresarial en pesos,16.8966,658140966854.47,5049
+2026-12-04,Institución oficial especial,22-1,Bancoldex,Comercial ordinario,Empresarial en pesos,16.8704,31603434741.78,10
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Comercial ordinario,Empresarial en pesos,21.8692,5781041617.0,488
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Comercial ordinario,Empresarial en pesos,23.4163,510904866.0,29
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Comercial ordinario,Empresarial en pesos,15.7733,2017774533.0,3
+2026-12-04,Cooperativa financiera,32-5,Confiar,Comercial ordinario,Empresarial en pesos,21.2229,700000000.0,2
+2026-12-04,Compañía de financiamiento,4-108,Iris CF,Comercial ordinario,Empresarial en pesos,20.3365,2268450000.0,4
+2026-12-04,Compañía de financiamiento,4-117,Credifamilia,Comercial ordinario,Empresarial en pesos,19.9,788867215.0,1
+2026-12-04,Compañía de financiamiento,4-122,RCI Colombia,Comercial ordinario,Empresarial en pesos,23.5869,2216701301.0,35
+2026-12-04,Compañía de financiamiento,4-31,GM Financial Colombia S.A. CF,Comercial ordinario,Empresarial en pesos,19.6139,55575429925.0,72
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Comercial ordinario,Empresarial en pesos,18.0502,85908720000.0,6
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Factoring,14.4112,27495795205.0,800
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Factoring,15.0143,412587092898.27,7855
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Factoring,14.4968,210285325682.97,417
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Factoring,16.2301,18785566370.61,319
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Factoring,14.1876,135074715807.81,3082
+2026-12-04,Banco,1-57,Banco Pichincha,Comercial ordinario,Factoring,12.8491,11927437000.14,148
+2026-12-04,Banco,1-6,Itaú,Comercial ordinario,Factoring,16.2078,34710313909.28,120
+2026-12-04,Banco,1-64,Banco J.P: Morgan Colombia,Comercial ordinario,Factoring,14.31,1161379.0,1
+2026-12-04,Banco,1-65,Lulo Bank,Comercial ordinario,Factoring,17.6353,4483519490.75,26
+2026-12-04,Banco,1-66,Banco BTG Pactual Colombia,Comercial ordinario,Factoring,15.304,38778518735.3,657
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Factoring,14.501,333012974099.0,14144
+2026-12-04,Banco,1-9,Citibank,Comercial ordinario,Factoring,15.0124,13522738777.83,317
+2026-12-04,Corporación financiera,2-42,BNP Paribas,Comercial ordinario,Factoring,13.2953,1580121061.58,6
+2026-12-04,Institución oficial especial,22-1,Bancoldex,Comercial ordinario,Factoring,16.4973,8689675311.81,943
+2026-12-04,Compañía de financiamiento,4-108,Iris CF,Comercial ordinario,Factoring,19.2135,8915409743.0,298
+2026-12-04,Compañía de financiamiento,4-122,RCI Colombia,Comercial ordinario,Factoring,18.442,60180942455.0,1733
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Comercial ordinario,Factoring,24.0566,4765355769.0,71
+2026-12-04,Banco,1-30,Banco Caja Social,Comercial ordinario,Financiero e institucional,15.44,730000000.0,1
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Financiero e institucional,15.25,77776692.0,4
+2026-12-04,Banco,1-58,Coopcentral,Comercial ordinario,Financiero e institucional,14.0573,26886000000.0,10
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Financiero e institucional,14.0948,253809196326.0,13
+2026-12-04,Cooperativa financiera,32-5,Confiar,Comercial ordinario,Financiero e institucional,18.9,787249843.0,2
+2026-12-04,Institución oficial especial,22-4,Finagro,Comercial ordinario,Financiero e institucional para colocaciones con recursos de redescuento,10.0157,234861425858.0,6965
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,17.4683,943314415.0,2
+2026-12-04,Banco,1-2,Banco Popular,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,14.93,2328000000.0,1
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,15.8115,23067237930.0,9
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,17.7355,11227799999.0,8
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,14.95,345600000.0,1
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,23.7,730000000.0,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,16.6392,9244179708.0,10
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,15.0037,6653707984.0,20
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,15.852,14816918870.0,29
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,17.0339,12483716239.0,20
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,16.885,2366536002.0,9
+2026-12-04,Banco,1-6,Itaú,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,14.2,242884950.0,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,17.3015,14047650753.0,29
+2026-12-04,Institución oficial especial,22-1,Bancoldex,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,17.41,1033582626.51,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Leasing financiero - financiación vehículos,15.746,7339221670.0,14
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Leasing financiero - financiación vehículos,15.5717,4184699042.0,15
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Leasing financiero - financiación vehículos,19.6973,3218176586.0,14
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Leasing financiero - financiación vehículos,19.0942,14036479935.0,35
+2026-12-04,Banco,1-55,Finandina,Comercial ordinario,Leasing financiero - financiación vehículos,22.5235,340900000.0,3
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Leasing financiero - financiación vehículos,15.4449,27340475737.0,43
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Leasing financiero - otros,16.1563,24940897964.0,12
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Leasing financiero - otros,14.11,234414017.0,1
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Leasing financiero - otros,16.7236,560657929.0,2
+2026-12-04,Banco,1-55,Finandina,Comercial ordinario,Leasing financiero - otros,19.3,154990000.0,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Leasing financiero - otros,13.192,27648756834.0,60
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Oficial o Gobierno,16.0287,41608386606.0,4
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Oficial o Gobierno,14.5373,42070119462.0,13
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Oficial o Gobierno,17.9645,120930692.0,3
+2026-12-04,Banco,1-43,Banagrario,Comercial ordinario,Oficial o Gobierno,12.0412,2714000000.0,2
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Oficial o Gobierno,14.99,4450000000.0,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Oficial o Gobierno,12.6468,13387089333.41,7
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Otros Comercial,14.2874,6764226100.0,20
+2026-12-04,Banco,1-43,Banagrario,Comercial ordinario,Otros Comercial,18.6505,33082427910.0,360
+2026-12-04,Banco,1-65,Lulo Bank,Comercial ordinario,Otros Comercial,16.5098,820000000.0,2
+2026-12-04,Banco,1-68,Banco Contactar,Comercial ordinario,Otros Comercial,28.34,251100000.0,4
+2026-12-04,Cooperativa financiera,32-5,Confiar,Comercial ordinario,Otros Comercial,18.9,385000000.0,1
+2026-12-04,Compañía de financiamiento,4-108,Iris CF,Comercial ordinario,Otros Comercial,21.6627,1069646138.0,4
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Comercial ordinario,Otros Comercial,26.2992,714000000.0,7
+2026-12-04,Compañía de financiamiento,4-121,Financiera Juriscoop CF,Comercial ordinario,Otros Comercial,17.4251,4980945368.06,7
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Comercial ordinario,Otros Comercial,26.82,200670000.0,1
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Comercial ordinario,Otros Comercial,27.6784,2740482780.0,34
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Otros Construcción (Colocacion en pesos),16.95,10000000000.0,2
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Otros Construcción (Colocacion en pesos),20.6706,2217262000.0,7
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,23.2548,151133889146.0,1658
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,28.01,97652374294.28,107
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,29.1698,90719632834.4,153
+2026-12-04,Banco,1-2,Banco Popular,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,15.8413,11090179178.37,18
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,29.12,647825250271.08,998
+2026-12-04,Banco,1-30,Banco Caja Social,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,28.5737,4241926960.17,933
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,26.3768,1181125357746.14,2825
+2026-12-04,Banco,1-43,Banagrario,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,28.9827,1161670475.69,59
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,29.0836,12228054377.88,96
+2026-12-04,Banco,1-54,Bancoomeva,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,28.0196,18811053.68,7
+2026-12-04,Banco,1-58,Coopcentral,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,28.0,259349781.97,9
+2026-12-04,Banco,1-6,Itaú,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,19.8873,53690942224.96,186
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,29.1554,386152722.97,24
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,19.1334,896575412346.86,13209
+2026-12-04,Banco,1-9,Citibank,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,28.29,11881349333.39,21
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial ordinario,Tarjeta de crédito empresarial,11.1877,48804456629.0,80368
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Comercial ordinario,Tarjeta de crédito empresarial,26.7825,1668043186.0,2334
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial ordinario,Tarjeta de crédito empresarial,8.579,13047454564.26,24242
+2026-12-04,Banco,1-2,Banco Popular,Comercial ordinario,Tarjeta de crédito empresarial,1.3318,113714080.72,160
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial ordinario,Tarjeta de crédito empresarial,28.5092,18070463642.01,19029
+2026-12-04,Banco,1-30,Banco Caja Social,Comercial ordinario,Tarjeta de crédito empresarial,25.3582,4855274291.0,17384
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial ordinario,Tarjeta de crédito empresarial,8.8844,41625722047.43,59028
+2026-12-04,Banco,1-43,Banagrario,Comercial ordinario,Tarjeta de crédito empresarial,16.1495,73866933.0,95
+2026-12-04,Banco,1-49,AV Villas,Comercial ordinario,Tarjeta de crédito empresarial,11.8255,351384046.59,559
+2026-12-04,Banco,1-54,Bancoomeva,Comercial ordinario,Tarjeta de crédito empresarial,28.6505,264607953.46,662
+2026-12-04,Banco,1-55,Finandina,Comercial ordinario,Tarjeta de crédito empresarial,28.0817,588969635.43,2215
+2026-12-04,Banco,1-58,Coopcentral,Comercial ordinario,Tarjeta de crédito empresarial,20.05,427697368.95,536
+2026-12-04,Banco,1-6,Itaú,Comercial ordinario,Tarjeta de crédito empresarial,2.5316,2952393345.03,3897
+2026-12-04,Banco,1-63,Banco Serfinanza,Comercial ordinario,Tarjeta de crédito empresarial,28.6572,520667081.12,982
+2026-12-04,Banco,1-7,Bancolombia,Comercial ordinario,Tarjeta de crédito empresarial,8.9166,198308143530.25,299202
+2026-12-04,Banco,1-9,Citibank,Comercial ordinario,Tarjeta de crédito empresarial,0.0,8948460278.15,26239
+2026-12-04,Cooperativa financiera,32-5,Confiar,Comercial ordinario,Tarjeta de crédito empresarial,27.7248,24847142.0,25
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Comercial ordinario,Tarjeta de crédito empresarial,28.85,34234239.0,121
+2026-12-04,Banco,1-30,Banco Caja Social,Comercial preferencial o corporativo,Construcción de proyectos de vivienda  vis (colocación en uvr),6.3433,12465219000.0,6
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial preferencial o corporativo,Construcción de proyectos de vivienda  vis (colocación en uvr),7.1458,45044861056.0,27
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en uvr),7.2792,37991396703.0,21
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial preferencial o corporativo,Construcción de proyectos de vivienda vis (colocación en pesos),14.95,1165000000.0,2
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial preferencial o corporativo,Corporativo,14.1937,215487485793.0,129
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Comercial preferencial o corporativo,Corporativo,15.84,2800000000.0,1
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial preferencial o corporativo,Corporativo,14.5367,387779507034.0,60
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial preferencial o corporativo,Corporativo,14.8338,83198090443.22,20
+2026-12-04,Banco,1-30,Banco Caja Social,Comercial preferencial o corporativo,Corporativo,15.1854,19194181000.0,16
+2026-12-04,Banco,1-39,Banco Davivienda,Comercial preferencial o corporativo,Corporativo,15.7972,246806598542.0,72
+2026-12-04,Banco,1-43,Banagrario,Comercial preferencial o corporativo,Corporativo,14.3226,9715999999.0,9
+2026-12-04,Banco,1-49,AV Villas,Comercial preferencial o corporativo,Corporativo,14.46,39113200195.0,23
+2026-12-04,Banco,1-58,Coopcentral,Comercial preferencial o corporativo,Corporativo,14.4205,16300000000.0,2
+2026-12-04,Banco,1-59,Banco Santander,Comercial preferencial o corporativo,Corporativo,15.9367,151472363045.0,1328
+2026-12-04,Banco,1-66,Banco BTG Pactual Colombia,Comercial preferencial o corporativo,Corporativo,17.87,58051279959.86,1
+2026-12-04,Banco,1-7,Bancolombia,Comercial preferencial o corporativo,Corporativo,14.4016,702857327278.0,411
+2026-12-04,Banco,1-9,Citibank,Comercial preferencial o corporativo,Corporativo,16.0396,143004098435.13,1654
+2026-12-04,Banco,1-1,Banco de Bogotá,Comercial tesoreria,Empresarial - Tesoreria,13.1752,67288000000.0,2
+2026-12-04,Banco,1-13,BBVA Colombia,Comercial tesoreria,Empresarial - Tesoreria,14.8,3000000000.0,1
+2026-12-04,Banco,1-23,Banco de Occidente,Comercial tesoreria,Empresarial - Tesoreria,15.2483,3347321452.8,2
+2026-12-04,Banco,1-59,Banco Santander,Comercial tesoreria,Empresarial - Tesoreria,12.8876,196446385366.0,2339
+2026-12-04,Banco,1-43,Banagrario,Comercial tesoreria,Otros Comercial,21.48,350000000.0,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Consumo empleados,8.25,1254403227.0,17
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Consumo empleados,11.57,27000000.0,1
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Consumo empleados,15.88,421992296.0,5
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Consumo empleados,17.0683,2221759637.0,70
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Consumo empleados,7.2,417341128.0,20
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Consumo empleados,15.2989,285000000.0,3
+2026-12-04,Banco,1-43,Banagrario,Consumo,Consumo empleados,6.3,120000000.0,1
+2026-12-04,Banco,1-52,Bancamía,Consumo,Consumo empleados,5.8387,16931761.0,6
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Consumo empleados,21.2608,393641342.57,1323
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Consumo empleados,12.216,3630755095.0,108
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Consumo,Consumo empleados,8.3,35000000.0,1
+2026-12-04,Cooperativa financiera,32-5,Confiar,Consumo,Consumo empleados,0.0,3038451.0,2
+2026-12-04,Compañía de financiamiento,4-26,Tuya,Consumo,Consumo empleados,12.0,126423000.0,6
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Consumo,Consumo empleados,15.71,84500000.0,1
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Consumo otros,13.0554,2107282546.95,62
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Consumo otros,17.0191,6649366248.0,2178
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Consumo otros,12.26,22400000.0,1
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Consumo,Consumo otros,27.5976,101200000.0,7
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Consumo,Consumo otros,28.32,5750000.0,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Crédito rotativo,26.7822,20131123642.0,11099
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Crédito rotativo,27.5159,66920130.0,49
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Crédito rotativo,26.8169,3276189853.72,2297
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Crédito rotativo,22.3477,1054689222.0,66
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Crédito rotativo,28.1741,100034575.0,56
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Crédito rotativo,27.9754,86532322026.55,48592
+2026-12-04,Banco,1-43,Banagrario,Consumo,Crédito rotativo,28.1408,92999922.0,14
+2026-12-04,Banco,1-49,AV Villas,Consumo,Crédito rotativo,24.7543,487510067.0,255
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Crédito rotativo,23.3348,3593330770.0,648
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Crédito rotativo,19.6934,920212641.0,417
+2026-12-04,Banco,1-67,Banco Unión,Consumo,Crédito rotativo,28.6982,6227888668.0,1907
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Crédito rotativo,24.6542,54816084857.72,24143
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Consumo,Crédito rotativo,24.8451,812706543.0,133
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Consumo,Crédito rotativo,28.32,301059786.0,500
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Créditos de consumo de bajo monto,52.0939,2113103030.0,1522
+2026-12-04,Banco,1-56,Banco Falabella,Consumo,Créditos de consumo de bajo monto,36.4223,616300000.0,147
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Créditos de consumo de bajo monto,59.0287,9191083000.0,5477
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Consumo,Créditos de consumo de bajo monto,0.0,56010868.02,921
+2026-12-04,Compañía de financiamiento,4-128,Nu Colombia CF,Consumo,Créditos de consumo de bajo monto,50.0051,8776573176.99,4544
+2026-12-04,Compañía de financiamiento,4-129,Koa CF,Consumo,Créditos de consumo de bajo monto,29.38,1190957.0,1
+2026-12-04,Compañía de financiamiento,4-130,Nequi CF,Consumo,Créditos de consumo de bajo monto,44.6414,65218552146.32,46768
+2026-12-04,Compañía de financiamiento,4-26,Tuya,Consumo,Créditos de consumo de bajo monto,64.3309,3108092961.0,12792
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Créditos educativos diferentes a libranza,24.7893,86106179.0,9
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Créditos educativos diferentes a libranza,20.84,3673054.37,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Libranza otros,18.8856,55434928338.0,1003
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Libranza otros,19.3566,56455892244.72,1214
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Libranza otros,17.8632,72622120330.86,1016
+2026-12-04,Banco,1-2,Banco Popular,Consumo,Libranza otros,17.5168,111271380000.0,1708
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Libranza otros,19.2741,45989978459.91,878
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Libranza otros,18.4254,21914571140.0,593
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Libranza otros,19.8668,53532681657.0,1740
+2026-12-04,Banco,1-43,Banagrario,Consumo,Libranza otros,17.643,31125605202.0,914
+2026-12-04,Banco,1-49,AV Villas,Consumo,Libranza otros,17.0159,36390052633.0,498
+2026-12-04,Banco,1-51,Bancien,Consumo,Libranza otros,19.8959,16475489746.0,535
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Libranza otros,24.46,192368832.0,8
+2026-12-04,Banco,1-55,Finandina,Consumo,Libranza otros,23.5931,4072418180.0,136
+2026-12-04,Banco,1-57,Banco Pichincha,Consumo,Libranza otros,15.5928,57436291547.53,601
+2026-12-04,Banco,1-58,Coopcentral,Consumo,Libranza otros,15.1478,120500000.0,5
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Libranza otros,26.0983,11796074799.0,784
+2026-12-04,Banco,1-67,Banco Unión,Consumo,Libranza otros,19.5574,3741588980.0,106
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Libranza otros,20.3558,45006184004.08,1781
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Consumo,Libranza otros,24.32,20400000.0,1
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Consumo,Libranza otros,17.3618,2896800000.0,116
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Consumo,Libranza otros,18.398,3459416410.0,274
+2026-12-04,Cooperativa financiera,32-5,Confiar,Consumo,Libranza otros,18.2205,5254862989.0,170
+2026-12-04,Compañía de financiamiento,4-108,Iris CF,Consumo,Libranza otros,19.5328,3598840426.0,105
+2026-12-04,Compañía de financiamiento,4-120,La Hipotecaria,Consumo,Libranza otros,20.8551,393286284.0,9
+2026-12-04,Compañía de financiamiento,4-121,Financiera Juriscoop CF,Consumo,Libranza otros,24.7414,2101471753.0,81
+2026-12-04,Compañía de financiamiento,4-129,Koa CF,Consumo,Libranza otros,21.1612,6732502609.0,306
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Consumo,Libranza otros,21.0719,5951746309.0,256
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Libre inversión,22.6992,187313186029.0,13120
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Libre inversión,13.0336,463807340.0,9
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Libre inversión,21.8279,118950115354.66,6127
+2026-12-04,Banco,1-2,Banco Popular,Consumo,Libre inversión,25.06,10000000.0,1
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Libre inversión,20.7516,50429282469.46,802
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Libre inversión,23.0447,29402882000.0,2206
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Libre inversión,22.7985,226803481330.0,9923
+2026-12-04,Banco,1-43,Banagrario,Consumo,Libre inversión,25.1538,486300000.0,24
+2026-12-04,Banco,1-49,AV Villas,Consumo,Libre inversión,19.3755,47018168765.0,955
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Libre inversión,23.9076,10164877672.0,213
+2026-12-04,Banco,1-55,Finandina,Consumo,Libre inversión,28.5055,1308869350.0,80
+2026-12-04,Banco,1-56,Banco Falabella,Consumo,Libre inversión,23.5303,52102955520.0,4320
+2026-12-04,Banco,1-58,Coopcentral,Consumo,Libre inversión,17.383,169500000.0,6
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Consumo,Libre inversión,28.5766,8636395000.0,1833
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Libre inversión,21.7959,2306039867.6,128
+2026-12-04,Banco,1-65,Lulo Bank,Consumo,Libre inversión,22.3539,16419027159.13,1624
+2026-12-04,Banco,1-67,Banco Unión,Consumo,Libre inversión,28.9052,78100000.0,6
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Libre inversión,21.856,250061243888.51,9907
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Consumo,Libre inversión,24.9482,2309701938.0,192
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Consumo,Libre inversión,22.8199,18127884782.0,981
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Consumo,Libre inversión,22.6319,4839676501.0,345
+2026-12-04,Cooperativa financiera,32-5,Confiar,Consumo,Libre inversión,18.5268,5076183682.0,375
+2026-12-04,Compañía de financiamiento,4-117,Credifamilia,Consumo,Libre inversión,23.6958,847651726.0,122
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Consumo,Libre inversión,24.8904,261507900.0,10
+2026-12-04,Compañía de financiamiento,4-120,La Hipotecaria,Consumo,Libre inversión,20.2785,22708832.0,2
+2026-12-04,Compañía de financiamiento,4-121,Financiera Juriscoop CF,Consumo,Libre inversión,27.1665,184780000.0,15
+2026-12-04,Compañía de financiamiento,4-124,Rappipay,Consumo,Libre inversión,23.0987,10572773959.4,987
+2026-12-04,Compañía de financiamiento,4-128,Nu Colombia CF,Consumo,Libre inversión,23.7793,11020116588.0,1690
+2026-12-04,Compañía de financiamiento,4-130,Nequi CF,Consumo,Libre inversión,26.8526,21249932600.0,2561
+2026-12-04,Compañía de financiamiento,4-26,Tuya,Consumo,Libre inversión,27.6156,2468200000.0,264
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Consumo,Libre inversión,27.8834,841920176.0,423
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Sobregiro en cuenta corriente persona natural,29.27,3983861685.0,4166
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Sobregiro en cuenta corriente persona natural,28.01,153083721.88,210
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Sobregiro en cuenta corriente persona natural,29.1611,287770784.6,297
+2026-12-04,Banco,1-2,Banco Popular,Consumo,Sobregiro en cuenta corriente persona natural,29.25,18032087.43,4
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Sobregiro en cuenta corriente persona natural,29.12,3545929128.77,1269
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Sobregiro en cuenta corriente persona natural,28.5184,1078675985.88,2436
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Sobregiro en cuenta corriente persona natural,28.8812,16324808878.32,17835
+2026-12-04,Banco,1-43,Banagrario,Consumo,Sobregiro en cuenta corriente persona natural,29.0191,1659292113.15,173
+2026-12-04,Banco,1-49,AV Villas,Consumo,Sobregiro en cuenta corriente persona natural,28.7438,205461645.25,135
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Sobregiro en cuenta corriente persona natural,29.01,33573542.57,13
+2026-12-04,Banco,1-56,Banco Falabella,Consumo,Sobregiro en cuenta corriente persona natural,29.0374,135894583.02,365
+2026-12-04,Banco,1-6,Itaú,Consumo,Sobregiro en cuenta corriente persona natural,29.26,1058728.91,2
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Sobregiro en cuenta corriente persona natural,28.3661,35586022.61,2
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Sobregiro en cuenta corriente persona natural,28.9074,34007316142.29,28744
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,18.1485,27562635627.0,175316
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,26.6367,478958606.0,2411
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,20.7318,97300674333.08,374892
+2026-12-04,Banco,1-2,Banco Popular,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,17.6557,1286729820.1,5662
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,27.949,4630768803.0,30643
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,17.8904,170166917822.77,1298918
+2026-12-04,Banco,1-43,Banagrario,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,19.7134,371994372.53,1331
+2026-12-04,Banco,1-49,AV Villas,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,17.8828,14568983588.25,67221
+2026-12-04,Banco,1-51,Bancien,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,6.9464,17163815.0,154
+2026-12-04,Banco,1-53,Banco W,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,28.3139,50848143.0,382
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,26.7311,6075952395.09,24711
+2026-12-04,Banco,1-55,Finandina,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,28.6023,902946324.33,8858
+2026-12-04,Banco,1-56,Banco Falabella,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,15.5631,88537751571.98,390761
+2026-12-04,Banco,1-58,Coopcentral,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,20.05,49349827.35,209
+2026-12-04,Banco,1-6,Itaú,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,3.8301,564556905.0,1342
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,28.3923,27561708444.2,84326
+2026-12-04,Banco,1-67,Banco Unión,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,26.67,76642211.0,255
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,17.4368,147953540096.91,769923
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,26.52,387792630.0,2636
+2026-12-04,Cooperativa financiera,32-5,Confiar,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,27.794,551914333.0,1493
+2026-12-04,Compañía de financiamiento,4-121,Financiera Juriscoop CF,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,18.9765,67994744.0,318
+2026-12-04,Compañía de financiamiento,4-128,Nu Colombia CF,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,26.9129,261823765948.87,2020582
+2026-12-04,Compañía de financiamiento,4-26,Tuya,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,26.0873,91465291763.0,279805
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,27.8805,5326390.0,4
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,14.8263,366210540238.0,1236437
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,26.4546,5077245732.0,21431
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,16.3166,233941439425.94,704137
+2026-12-04,Banco,1-2,Banco Popular,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,15.6983,26042552318.79,82250
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,27.6636,106830524881.0,423168
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,27.9267,25735116611.0,117450
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,18.303,1092114689109.75,4056626
+2026-12-04,Banco,1-43,Banagrario,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,17.9875,6772571534.79,16986
+2026-12-04,Banco,1-49,AV Villas,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,14.1475,59882309180.65,191634
+2026-12-04,Banco,1-51,Bancien,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,25.6182,391114925.11,1918
+2026-12-04,Banco,1-53,Banco W,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,28.3555,412686203.0,2063
+2026-12-04,Banco,1-55,Finandina,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,28.3904,7819649060.35,27756
+2026-12-04,Banco,1-56,Banco Falabella,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,14.1355,240370301294.17,919933
+2026-12-04,Banco,1-58,Coopcentral,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,20.05,367765695.99,1016
+2026-12-04,Banco,1-6,Itaú,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,3.7434,445961521.28,144
+2026-12-04,Banco,1-63,Banco Serfinanza,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,28.0795,26806796479.95,77515
+2026-12-04,Banco,1-65,Lulo Bank,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,13.3935,10548158383.2,66184
+2026-12-04,Banco,1-67,Banco Unión,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,26.67,91674453.0,278
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,12.626,823082329902.22,3071864
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,26.52,214419334.0,1178
+2026-12-04,Cooperativa financiera,32-5,Confiar,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,27.7748,336112885.0,536
+2026-12-04,Compañía de financiamiento,4-121,Financiera Juriscoop CF,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,19.6776,636627240.0,2288
+2026-12-04,Compañía de financiamiento,4-128,Nu Colombia CF,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,27.2529,265996066569.09,1699352
+2026-12-04,Compañía de financiamiento,4-26,Tuya,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,25.0378,66718445164.0,201641
+2026-12-04,Compañía de financiamiento,4-46,Coltefinanciera,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,27.9573,343413842.0,640
+2026-12-04,Banco,1-1,Banco de Bogotá,Consumo,Vehículo,19.3197,20405776021.0,260
+2026-12-04,Banco,1-13,BBVA Colombia,Consumo,Vehículo,20.6464,31519973527.0,392
+2026-12-04,Banco,1-23,Banco de Occidente,Consumo,Vehículo,19.0433,50412918235.18,543
+2026-12-04,Banco,1-30,Banco Caja Social,Consumo,Vehículo,18.9611,13440777487.0,170
+2026-12-04,Banco,1-39,Banco Davivienda,Consumo,Vehículo,18.6345,26886553333.0,309
+2026-12-04,Banco,1-43,Banagrario,Consumo,Vehículo,20.9,45051999.0,1
+2026-12-04,Banco,1-54,Bancoomeva,Consumo,Vehículo,20.3743,1797971300.0,21
+2026-12-04,Banco,1-55,Finandina,Consumo,Vehículo,21.6932,92170038123.0,1194
+2026-12-04,Banco,1-59,Banco Santander,Consumo,Vehículo,18.2924,117197436056.0,1570
+2026-12-04,Banco,1-7,Bancolombia,Consumo,Vehículo,14.1286,72174557721.0,815
+2026-12-04,Compañía de financiamiento,4-122,RCI Colombia,Consumo,Vehículo,21.6071,57923944450.0,955
+2026-12-04,Compañía de financiamiento,4-31,GM Financial Colombia S.A. CF,Consumo,Vehículo,20.8319,42970299735.0,694
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),17.4176,7977118780.0,1207
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),19.4334,52890000.0,7
+2026-12-04,Cooperativa financiera,32-5,Confiar,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),17.16,7505882.0,1
+2026-12-04,Banco,1-30,Banco Caja Social,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),55.2229,152300000.0,32
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),33.7885,3217235000.0,582
+2026-12-04,Banco,1-52,Bancamía,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),64.326,2634952156.5,493
+2026-12-04,Banco,1-53,Banco W,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),65.3671,1284993352.0,363
+2026-12-04,Banco,1-59,Banco Santander,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),60.0285,1414442628.66,371
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),65.0413,3691377416.62,1224
+2026-12-04,Banco,1-62,Mibanco,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),63.937,1664857300.0,475
+2026-12-04,Banco,1-68,Banco Contactar,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),63.1283,2140000000.0,528
+2026-12-04,Banco,1-7,Bancolombia,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),56.3014,208900000.0,33
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),41.2841,63200000.0,9
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),35.7315,14190774.0,2
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),62.6472,905340000.0,235
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),44.8945,44252092.0,58
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),18.0533,6786097370.0,1009
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),19.213,33400000.0,5
+2026-12-04,Banco,1-30,Banco Caja Social,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),62.1702,5638824000.0,1088
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),34.3457,7167726000.0,1182
+2026-12-04,Banco,1-52,Bancamía,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),67.0137,8288936682.5,1693
+2026-12-04,Banco,1-53,Banco W,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),68.4188,7351986269.31,2237
+2026-12-04,Banco,1-59,Banco Santander,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),66.6261,3102107987.91,808
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),64.7165,19036559392.55,6148
+2026-12-04,Banco,1-62,Mibanco,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),65.9543,15771979342.12,4772
+2026-12-04,Banco,1-68,Banco Contactar,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),73.0021,5994900000.0,1391
+2026-12-04,Banco,1-7,Bancolombia,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),61.4316,2716181007.99,448
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),40.7142,457330000.0,74
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),70.4897,80134425.0,16
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),38.0948,187204554.0,28
+2026-12-04,Cooperativa financiera,32-5,Confiar,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),27.1764,118516623.0,23
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),64.1156,1618290000.0,384
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),75.2465,2098455589.64,2327
+2026-12-04,Banco,1-23,Banco de Occidente,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),21.503,1262065061.17,12
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),18.4495,25456943900.0,424
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),20.9419,256000000.0,4
+2026-12-04,Cooperativa financiera,32-5,Confiar,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),18.9717,249114241.0,3
+2026-12-04,Banco,1-30,Banco Caja Social,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),26.2584,27416151853.0,352
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),23.7241,3626740000.0,56
+2026-12-04,Banco,1-49,AV Villas,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),16.6491,2101929428.0,16
+2026-12-04,Banco,1-52,Bancamía,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),34.7936,20280592491.0,285
+2026-12-04,Banco,1-53,Banco W,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),30.3245,12015350051.99,165
+2026-12-04,Banco,1-55,Finandina,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),25.3496,1569460845.0,19
+2026-12-04,Banco,1-59,Banco Santander,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),34.33,953184820.17,19
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),33.3172,5900400000.0,92
+2026-12-04,Banco,1-62,Mibanco,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),31.6542,30189881800.0,434
+2026-12-04,Banco,1-68,Banco Contactar,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),40.1288,1373800000.0,23
+2026-12-04,Banco,1-7,Bancolombia,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),22.9499,8067589418.05,142
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),35.7263,1047520000.0,17
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),36.6356,157000000.0,2
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),26.3247,150301152.0,2
+2026-12-04,Cooperativa financiera,32-5,Confiar,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),26.6748,476269267.0,6
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),38.5159,1327100000.0,21
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),28.6263,3291777849.36,99
+2026-12-04,Compañía de financiamiento,4-31,GM Financial Colombia S.A. CF,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),25.6226,1247561627.0,10
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),17.3805,42695553400.0,1917
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),20.4877,75000000.0,4
+2026-12-04,Banco,1-30,Banco Caja Social,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),30.1358,1181250000.0,59
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),25.0329,5037662000.0,246
+2026-12-04,Banco,1-52,Bancamía,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),36.0336,1767524596.5,109
+2026-12-04,Banco,1-53,Banco W,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),34.0546,2423102600.87,137
+2026-12-04,Banco,1-59,Banco Santander,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),36.996,1626860593.28,116
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),37.7925,4549090000.0,304
+2026-12-04,Banco,1-62,Mibanco,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),37.3221,1716877000.0,89
+2026-12-04,Banco,1-68,Banco Contactar,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),33.3397,4921300000.0,307
+2026-12-04,Banco,1-7,Bancolombia,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),32.251,906782354.0,42
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),34.2311,350700000.0,14
+2026-12-04,Cooperativa financiera,32-5,Confiar,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),26.2932,99063093.0,3
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),36.3812,1029350000.0,63
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),30.2407,44857258.97,21
+2026-12-04,Banco,1-30,Banco Caja Social,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),47.9604,246000000.0,12
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),17.4234,30670319060.0,1409
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),20.7624,145000000.0,6
+2026-12-04,Banco,1-30,Banco Caja Social,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),46.8954,18218081400.0,887
+2026-12-04,Banco,1-43,Banagrario,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),30.7606,11790264000.0,578
+2026-12-04,Banco,1-49,AV Villas,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),24.58,20000000.0,1
+2026-12-04,Banco,1-52,Bancamía,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),50.9323,12393458451.0,670
+2026-12-04,Banco,1-53,Banco W,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),49.1885,8065748670.8,431
+2026-12-04,Banco,1-59,Banco Santander,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),56.0644,1744376679.09,115
+2026-12-04,Banco,1-60,Banco Mundo Mujer,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),48.4979,15574922000.0,939
+2026-12-04,Banco,1-62,Mibanco,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),51.5797,15934306261.0,825
+2026-12-04,Banco,1-68,Banco Contactar,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),56.5338,5753000000.0,329
+2026-12-04,Banco,1-7,Bancolombia,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),36.0133,10344046120.23,438
+2026-12-04,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),38.0409,1644300000.0,73
+2026-12-04,Cooperativa financiera,32-2,JFK Cooperativa Financiera,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),51.681,527600000.0,28
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),29.6234,240712833.0,11
+2026-12-04,Cooperativa financiera,32-5,Confiar,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),27.4698,899856031.0,40
+2026-12-04,Compañía de financiamiento,4-118,Crezcamos,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),53.8875,1103500000.0,59
+2026-12-04,Compañía de financiamiento,4-127,Bold CF,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),51.4799,4304837056.66,1130
+2026-12-04,Compañía de financiamiento,4-31,GM Financial Colombia S.A. CF,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),27.3602,74229794.0,2
+2026-12-04,Banco,1-1,Banco de Bogotá,Vivienda,Adquisición de vivienda no vis (colocación en pesos),15.7653,46765901808.0,241
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Adquisición de vivienda no vis (colocación en pesos),14.7025,27381511672.44,125
+2026-12-04,Banco,1-23,Banco de Occidente,Vivienda,Adquisición de vivienda no vis (colocación en pesos),14.5466,18368356438.0,62
+2026-12-04,Banco,1-30,Banco Caja Social,Vivienda,Adquisición de vivienda no vis (colocación en pesos),15.5978,15448792893.0,102
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición de vivienda no vis (colocación en pesos),15.485,50840676815.0,219
+2026-12-04,Banco,1-43,Banagrario,Vivienda,Adquisición de vivienda no vis (colocación en pesos),14.4013,3469278663.0,22
+2026-12-04,Banco,1-49,AV Villas,Vivienda,Adquisición de vivienda no vis (colocación en pesos),14.635,12394431642.0,44
+2026-12-04,Banco,1-54,Bancoomeva,Vivienda,Adquisición de vivienda no vis (colocación en pesos),15.8552,1727500000.0,8
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Adquisición de vivienda no vis (colocación en pesos),15.755,67430441458.0,249
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Adquisición de vivienda no vis (colocación en pesos),12.3721,9470054055.59,41
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Vivienda,Adquisición de vivienda no vis (colocación en pesos),16.77,119700000.0,1
+2026-12-04,Cooperativa financiera,32-5,Confiar,Vivienda,Adquisición de vivienda no vis (colocación en pesos),15.3,126000000.0,1
+2026-12-04,Compañía de financiamiento,4-117,Credifamilia,Vivienda,Adquisición de vivienda no vis (colocación en pesos),16.99,245657704.0,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Vivienda,Adquisición de vivienda no vis (colocación en uvr),9.2574,4367208914.0,11
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Adquisición de vivienda no vis (colocación en uvr),8.3593,2168012581.95,9
+2026-12-04,Banco,1-23,Banco de Occidente,Vivienda,Adquisición de vivienda no vis (colocación en uvr),7.9656,1215000000.0,3
+2026-12-04,Banco,1-30,Banco Caja Social,Vivienda,Adquisición de vivienda no vis (colocación en uvr),8.5611,1032643084.0,6
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición de vivienda no vis (colocación en uvr),9.0196,2001934000.0,9
+2026-12-04,Banco,1-43,Banagrario,Vivienda,Adquisición de vivienda no vis (colocación en uvr),9.3225,978998000.0,4
+2026-12-04,Banco,1-49,AV Villas,Vivienda,Adquisición de vivienda no vis (colocación en uvr),8.6433,666303000.0,4
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Adquisición de vivienda no vis (colocación en uvr),9.9513,6567165832.0,28
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Adquisición de vivienda no vis (colocación en uvr),7.0905,5080923544.28,20
+2026-12-04,Compañía de financiamiento,4-120,La Hipotecaria,Vivienda,Adquisición de vivienda no vis (colocación en uvr),9.0,188161400.0,1
+2026-12-04,Banco,1-1,Banco de Bogotá,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.4921,26794207977.0,209
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Adquisición de vivienda vis (colocación en pesos),13.2728,14902200444.0,142
+2026-12-04,Banco,1-23,Banco de Occidente,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.7311,2498620239.0,20
+2026-12-04,Banco,1-30,Banco Caja Social,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.4615,22677566819.0,289
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.6025,57171346928.0,467
+2026-12-04,Banco,1-43,Banagrario,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.2058,3275789213.0,36
+2026-12-04,Banco,1-49,AV Villas,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.5098,6038468800.0,53
+2026-12-04,Banco,1-54,Bancoomeva,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.4851,501400000.0,4
+2026-12-04,Banco,1-67,Banco Unión,Vivienda,Adquisición de vivienda vis (colocación en pesos),17.0,690377067.0,5
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Adquisición de vivienda vis (colocación en pesos),15.2278,47437214089.0,347
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Adquisición de vivienda vis (colocación en pesos),11.5064,16910167337.25,142
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.8458,837622735.0,8
+2026-12-04,Cooperativa financiera,32-5,Confiar,Vivienda,Adquisición de vivienda vis (colocación en pesos),14.7168,2471008729.0,38
+2026-12-04,Compañía de financiamiento,4-117,Credifamilia,Vivienda,Adquisición de vivienda vis (colocación en pesos),16.99,448641199.24,6
+2026-12-04,Banco,1-1,Banco de Bogotá,Vivienda,Adquisición de vivienda vis (colocación en uvr),8.6697,10702838436.0,79
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Adquisición de vivienda vis (colocación en uvr),7.3601,11041480952.0,84
+2026-12-04,Banco,1-30,Banco Caja Social,Vivienda,Adquisición de vivienda vis (colocación en uvr),7.993,7948400241.0,60
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición de vivienda vis (colocación en uvr),7.977,21450264296.0,166
+2026-12-04,Banco,1-43,Banagrario,Vivienda,Adquisición de vivienda vis (colocación en uvr),8.805,1003641850.0,8
+2026-12-04,Banco,1-49,AV Villas,Vivienda,Adquisición de vivienda vis (colocación en uvr),8.7956,1423127304.0,12
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Adquisición de vivienda vis (colocación en uvr),9.2447,23096375090.0,179
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Adquisición de vivienda vis (colocación en uvr),5.1749,21906274653.72,164
+2026-12-04,Compañía de financiamiento,4-117,Credifamilia,Vivienda,Adquisición de vivienda vis (colocación en uvr),10.2921,4417408174.0,40
+2026-12-04,Compañía de financiamiento,4-120,La Hipotecaria,Vivienda,Adquisición de vivienda vis (colocación en uvr),8.6449,1293705375.0,11
+2026-12-04,Banco,1-1,Banco de Bogotá,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),14.9155,10355522581.0,21
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),14.2192,15351897530.0,37
+2026-12-04,Banco,1-23,Banco de Occidente,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),14.4593,10343381541.0,18
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),14.8874,40661257577.0,114
+2026-12-04,Institución oficial especial,22-11,Caja de Vivienda Militar y de Polícia,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),7.7,1196000000.0,2
+2026-12-04,Banco,1-23,Banco de Occidente,Vivienda,Adquisición leasing habitacional no vis (colocación en uvr),8.1951,5260000000.0,3
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición leasing habitacional no vis (colocación en uvr),8.9361,962785223.0,3
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),11.4,200000000.0,1
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),14.0167,5455176777.0,37
+2026-12-04,Institución oficial especial,22-11,Caja de Vivienda Militar y de Polícia,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),9.5,675092870.0,5
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Adquisición leasing habitacional vis (colocación en uvr),8.1,290000000.0,2
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),15.2839,9521067328.0,54
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),12.1,65090000.0,1
+2026-12-04,Cooperativa financiera,32-4,Cotrafa,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),16.77,200000000.0,1
+2026-12-04,Cooperativa financiera,32-5,Confiar,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),15.65,200085224.0,1
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Construcción de vivienda individual no vis (colocación en uvr),9.9117,643877485.0,4
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Construcción de vivienda individual vis (colocación en pesos),15.1333,2361202615.0,33
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Construcción de vivienda individual vis (colocación en pesos),11.397,100473500.0,3
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Construcción de vivienda individual vis (colocación en uvr),9.1547,169000000.0,4
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Libranza adquisición de vivienda diferente de vis (colocación en pesos),14.0,133785000.0,1
+2026-12-04,Institución oficial especial,22-11,Caja de Vivienda Militar y de Polícia,Vivienda,Libranza adquisición de vivienda diferente de vis (colocación en pesos),8.8759,10328054111.13,26
+2026-12-04,Institución oficial especial,22-11,Caja de Vivienda Militar y de Polícia,Vivienda,Libranza adquisición de vivienda vis (colocación en pesos),8.9436,3706546538.6,29
+2026-12-04,Banco,1-1,Banco de Bogotá,Vivienda,Vivienda empleados,5.5289,2711929120.0,10
+2026-12-04,Banco,1-12,Banco GNB Sudameris,Vivienda,Vivienda empleados,4.07,885600000.0,8
+2026-12-04,Banco,1-13,BBVA Colombia,Vivienda,Vivienda empleados,12.1618,1354129558.0,7
+2026-12-04,Banco,1-2,Banco Popular,Vivienda,Vivienda empleados,4.07,426940922.0,2
+2026-12-04,Banco,1-39,Banco Davivienda,Vivienda,Vivienda empleados,13.2696,3273124139.0,22
+2026-12-04,Banco,1-43,Banagrario,Vivienda,Vivienda empleados,5.0,564814550.0,4
+2026-12-04,Banco,1-49,AV Villas,Vivienda,Vivienda empleados,11.0,105921630.0,1
+2026-12-04,Banco,1-52,Bancamía,Vivienda,Vivienda empleados,4.0,52655203.0,1
+2026-12-04,Banco,1-63,Banco Serfinanza,Vivienda,Vivienda empleados,12.09,218400000.0,1
+2026-12-04,Banco,1-7,Bancolombia,Vivienda,Vivienda empleados,4.91,2475145900.0,9
+2026-12-04,Institución oficial especial,22-1,Bancoldex,Vivienda,Vivienda empleados,6.0,290000000.0,1
+2026-12-04,Institución oficial especial,22-8,Fondo Nacional del Ahorro,Vivienda,Vivienda empleados,0.0,1716606955.22,5
+2026-12-04,Cooperativa financiera,32-5,Confiar,Vivienda,Vivienda empleados,6.0,320000000.0,2
