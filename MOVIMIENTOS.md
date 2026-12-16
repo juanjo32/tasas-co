@@ -1,25 +1,25 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-15 05:05 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-16 01:05 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.502,50** el 2026-12-15. Variación en 30 días: 5,60%; en un año: -7,55%. Rango de 52 semanas: $3.048 a $3.875.
+**$3.505,18** el 2026-12-16. Variación en 30 días: 5,68%; en un año: -8,18%. Rango de 52 semanas: $3.048 a $3.875.
 
 ## Tasa de usura (consumo y ordinario)
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-09)
+## CDT: mejores tasas (últimos 7 días al 2026-12-11)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 9,59% | +0,12 p.p. | 9,73% | Bancolombia |
-| 60 días | 9,59% | −0,08 p.p. | 10,59% | Banco de Bogotá |
-| 90 días | 10,85% | +0,13 p.p. | 12,25% | Mibanco |
-| 180 días | 11,25% | +0,01 p.p. | 12,70% | Tuya |
-| 360 días | 12,68% | +0,14 p.p. | 13,69% | RCI Colombia |
-| Más de 360 días | 14,50% | +1,39 p.p. | 14,94% | Bancolombia |
+| 30 días | 9,81% | +0,28 p.p. | 10,01% | Bancolombia |
+| 60 días | 9,88% | +0,36 p.p. | 10,53% | Banco de Bogotá |
+| 90 días | 10,75% | +0,01 p.p. | 12,33% | Finandina BIC |
+| 180 días | 11,23% | −0,30 p.p. | 12,74% | Tuya |
+| 360 días | 12,46% | −0,35 p.p. | 13,44% | La Hipotecaria |
+| Más de 360 días | 14,56% | +1,49 p.p. | 15,21% | Bancolombia |
 
 ## Crédito de consumo (semana al 2026-12-04)
 
@@ -37,9 +37,9 @@ _Actualizado: 2026-12-15 05:05 (hora Colombia). Fuente: Superintendencia Financi
 
 - **Banco Serfinanza**, Libranza: 26,10% (+7,62 p.p.)
 - **Nequi CF**, Consumo de bajo monto: 44,64% (+2,54 p.p.)
-- **AV Villas**, CDT 90 días: 11,51% (+2,34 p.p.)
 - **Tuya**, Consumo de bajo monto: 64,33% (+1,42 p.p.)
 - **Banco de Occidente**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 27,66% (+1,39 p.p.)
+- **Banco Davivienda**, Consumo de bajo monto: 52,09% (+1,31 p.p.)
 
 ## Mayores bajadas (4 semanas)
 
