@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-17 21:19 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-18 12:44 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -10,16 +10,16 @@ _Actualizado: 2026-12-17 21:19 (hora Colombia). Fuente: Superintendencia Financi
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-15)
+## CDT: mejores tasas (últimos 7 días al 2026-12-16)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 10,58% | +1,00 p.p. | 10,84% | Bancolombia |
-| 60 días | 10,36% | +0,93 p.p. | 11,01% | Bancolombia |
-| 90 días | 10,81% | +0,11 p.p. | 12,35% | Finandina BIC |
-| 180 días | 11,30% | −0,26 p.p. | 12,74% | Tuya |
-| 360 días | 12,61% | −0,18 p.p. | 13,45% | La Hipotecaria |
-| Más de 360 días | 14,41% | +1,35 p.p. | 15,17% | Bancolombia |
+| 30 días | 10,89% | +1,31 p.p. | 11,21% | Bancolombia |
+| 60 días | 10,51% | +1,07 p.p. | 11,36% | Bancolombia |
+| 90 días | 10,93% | +0,30 p.p. | 12,38% | Finandina BIC |
+| 180 días | 11,38% | −0,26 p.p. | 12,76% | Tuya |
+| 360 días | 12,60% | −0,15 p.p. | 13,44% | Findeter |
+| Más de 360 días | 13,25% | +0,18 p.p. | 13,92% | Bancolombia |
 
 ## Crédito de consumo (semana al 2026-12-04)
 
@@ -39,7 +39,7 @@ _Actualizado: 2026-12-17 21:19 (hora Colombia). Fuente: Superintendencia Financi
 - **Nequi CF**, Consumo de bajo monto: 44,64% (+2,54 p.p.)
 - **Tuya**, Consumo de bajo monto: 64,33% (+1,42 p.p.)
 - **Banco de Occidente**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 27,66% (+1,39 p.p.)
-- **Finandina BIC**, CDT 360 días: 13,11% (+1,37 p.p.)
+- **Banco Davivienda**, Consumo de bajo monto: 52,09% (+1,31 p.p.)
 
 ## Mayores bajadas (4 semanas)
 
