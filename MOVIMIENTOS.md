@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-20 21:04 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-21 16:07 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -10,16 +10,16 @@ _Actualizado: 2026-12-20 21:04 (hora Colombia). Fuente: Superintendencia Financi
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-16)
+## CDT: mejores tasas (últimos 7 días al 2026-12-18)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 10,89% | +1,31 p.p. | 11,21% | Bancolombia |
-| 60 días | 10,51% | +1,07 p.p. | 11,36% | Bancolombia |
-| 90 días | 10,93% | +0,30 p.p. | 12,38% | Finandina BIC |
-| 180 días | 11,38% | −0,26 p.p. | 12,76% | Tuya |
-| 360 días | 12,60% | −0,15 p.p. | 13,44% | Findeter |
-| Más de 360 días | 13,25% | +0,18 p.p. | 13,92% | Bancolombia |
+| 30 días | 11,08% | +1,57 p.p. | 11,50% | Bancolombia |
+| 60 días | 10,66% | +0,88 p.p. | 11,59% | Bancolombia |
+| 90 días | 11,01% | +0,26 p.p. | 12,18% | Mibanco |
+| 180 días | 11,45% | +0,09 p.p. | 13,09% | La Hipotecaria |
+| 360 días | 12,64% | +0,40 p.p. | 13,44% | Findeter |
+| Más de 360 días | 13,14% | +0,09 p.p. | 13,64% | Banco BTG Pactual Colombia |
 
 ## Crédito de consumo (semana al 2026-12-11)
 
