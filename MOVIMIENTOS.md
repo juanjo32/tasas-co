@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-22 22:19 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-23 14:03 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -10,16 +10,16 @@ _Actualizado: 2026-12-22 22:19 (hora Colombia). Fuente: Superintendencia Financi
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-18)
+## CDT: mejores tasas (últimos 7 días al 2026-12-21)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 11,07% | +1,56 p.p. | 11,51% | Bancolombia |
-| 60 días | 10,74% | +0,96 p.p. | 11,60% | Bancolombia |
-| 90 días | 11,26% | +0,51 p.p. | 12,29% | Banco de Occidente |
-| 180 días | 11,45% | +0,09 p.p. | 12,78% | Tuya |
-| 360 días | 12,61% | +0,37 p.p. | 13,48% | La Hipotecaria |
-| Más de 360 días | 13,19% | +0,14 p.p. | 14,00% | Corficolombiana |
+| 30 días | 11,08% | +1,60 p.p. | 11,53% | Bancolombia |
+| 60 días | 10,94% | +1,18 p.p. | 11,61% | Bancolombia |
+| 90 días | 11,26% | +0,56 p.p. | 12,28% | Banco de Occidente |
+| 180 días | 11,48% | +0,17 p.p. | 12,78% | Tuya |
+| 360 días | 12,60% | +0,31 p.p. | 13,48% | La Hipotecaria |
+| Más de 360 días | 13,20% | +0,22 p.p. | 14,11% | Corficolombiana |
 
 ## Crédito de consumo (semana al 2026-12-11)
 
