@@ -1,10 +1,10 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-23 14:03 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-23 22:23 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.472,70** el 2026-12-23. Variación en 30 días: 0,31%; en un año: -8,43%. Rango de 52 semanas: $3.048 a $3.798.
+**$3.450,90** el 2026-12-24. Variación en 30 días: -1,57%; en un año: -8,21%. Rango de 52 semanas: $3.048 a $3.798.
 
 ## Tasa de usura (consumo y ordinario)
 
