@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-24 22:05 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-25 13:44 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -10,44 +10,44 @@ _Actualizado: 2026-12-24 22:05 (hora Colombia). Fuente: Superintendencia Financi
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-22)
+## CDT: mejores tasas (últimos 7 días al 2026-12-23)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 11,11% | +1,60 p.p. | 11,76% | Itaú |
-| 60 días | 10,87% | +1,06 p.p. | 11,61% | Bancolombia |
-| 90 días | 11,27% | +0,50 p.p. | 12,28% | Banco de Occidente |
-| 180 días | 11,53% | +0,17 p.p. | 12,80% | Banco Contactar |
-| 360 días | 12,50% | +0,16 p.p. | 13,56% | La Hipotecaria |
-| Más de 360 días | 13,17% | +0,34 p.p. | 14,31% | Finandina BIC |
+| 30 días | 11,14% | +1,60 p.p. | 11,72% | Itaú |
+| 60 días | 10,97% | +1,20 p.p. | 11,61% | Bancolombia |
+| 90 días | 11,24% | +0,48 p.p. | 12,18% | Banco de Occidente |
+| 180 días | 11,53% | +0,21 p.p. | 12,83% | Banco Contactar |
+| 360 días | 12,58% | +0,34 p.p. | 13,57% | La Hipotecaria |
+| Más de 360 días | 13,17% | +0,39 p.p. | 14,12% | Corficolombiana |
 
-## Crédito de consumo (semana al 2026-12-11)
+## Crédito de consumo (semana al 2026-12-18)
 
 | Producto | Promedio | Cambio 4 sem. | Más barato | Entidad |
 |---|---|---|---|---|
-| Tarjeta de crédito \(ingresos \> 2 SMMLV\) | 17,35% | −1,71 p.p. | 12,58% | Bancolombia |
-| Tarjeta de crédito \(ingresos ≤ 2 SMMLV\) | 21,71% | −0,81 p.p. | 16,00% | Banco Falabella |
-| Libre inversión | 22,89% | +0,55 p.p. | 18,40% | Confiar |
-| Libranza | 18,40% | −0,22 p.p. | 15,74% | Banco Pichincha |
-| Vehículo | 18,21% | −2,34 p.p. | 13,28% | Bancolombia |
-| Crédito rotativo | 27,90% | +0,73 p.p. | 19,78% | Banco Serfinanza |
-| Consumo de bajo monto | 48,50% | +1,15 p.p. | 39,58% | Banco Falabella |
+| Tarjeta de crédito \(ingresos \> 2 SMMLV\) | 17,38% | −0,52 p.p. | 12,57% | Bancolombia |
+| Tarjeta de crédito \(ingresos ≤ 2 SMMLV\) | 21,81% | +0,13 p.p. | 15,81% | Banco Falabella |
+| Libre inversión | 22,61% | +0,31 p.p. | 18,82% | Confiar |
+| Libranza | 18,31% | −0,32 p.p. | 15,69% | Banco Pichincha |
+| Vehículo | 18,67% | −1,43 p.p. | 13,12% | Bancolombia |
+| Crédito rotativo | 27,76% | +0,74 p.p. | 19,46% | Banco Serfinanza |
+| Consumo de bajo monto | 48,04% | +0,66 p.p. | 36,44% | Banco Falabella |
 
 ## Mayores subidas (4 semanas)
 
-- **Banco Davivienda**, Consumo de bajo monto: 68,31% (+17,05 p.p.)
-- **Bancoomeva**, Crédito rotativo: 27,10% (+4,78 p.p.)
-- **Banco de Occidente**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 28,43% (+2,16 p.p.)
-- **Tuya**, Consumo de bajo monto: 65,34% (+1,78 p.p.)
-- **Banco Serfinanza**, Tarjeta de crédito \(ingresos ≤ 2 SMMLV\): 29,05% (+1,64 p.p.)
+- **Banco Davivienda**, Consumo de bajo monto: 71,70% (+17,16 p.p.)
+- **Bancoomeva**, Crédito rotativo: 23,76% (+2,13 p.p.)
+- **Nu Colombia CF**, Consumo de bajo monto: 51,39% (+1,96 p.p.)
+- **Tuya**, Consumo de bajo monto: 65,72% (+1,86 p.p.)
+- **Banco de Occidente**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 28,15% (+1,81 p.p.)
 
 ## Mayores bajadas (4 semanas)
 
-- **Banco Davivienda**, Tarjeta de crédito \(ingresos ≤ 2 SMMLV\): 16,27% (−6,54 p.p.)
-- **Banco Davivienda**, Tarjeta de crédito \(ingresos \> 2 SMMLV\): 17,90% (−4,67 p.p.)
-- **Banco Santander**, Vehículo: 17,05% (−4,58 p.p.)
-- **Bancolombia**, Vehículo: 13,28% (−2,99 p.p.)
-- **GM Financial Colombia S.A. CF**, Vehículo: 20,02% (−2,95 p.p.)
+- **Bancolombia**, Vehículo: 13,12% (−3,49 p.p.)
+- **GM Financial Colombia S.A. CF**, Vehículo: 19,85% (−2,25 p.p.)
+- **Banco Serfinanza**, Libranza: 17,34% (−1,92 p.p.)
+- **Bancolombia**, Consumo de bajo monto: 58,64% (−1,48 p.p.)
+- **RCI Colombia**, Vehículo: 21,49% (−1,34 p.p.)
 
 ---
 Tasas efectivas anuales promedio ponderadas por monto. Rankings solo con entidades con al menos 0,3% del monto del plazo o producto. No es asesoría financiera.
