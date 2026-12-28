@@ -1,25 +1,25 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-27 21:52 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-28 17:28 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.386,60** el 2026-12-25. Variación en 30 días: -5,72%; en un año: -8,64%. Rango de 52 semanas: $3.048 a $3.798.
+**$3.406,91** el 2026-12-29. Variación en 30 días: -2,62%; en un año: -8,32%. Rango de 52 semanas: $3.048 a $3.798.
 
 ## Tasa de usura (consumo y ordinario)
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-23)
+## CDT: mejores tasas (últimos 7 días al 2026-12-24)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 11,14% | +1,60 p.p. | 11,72% | Itaú |
-| 60 días | 10,97% | +1,20 p.p. | 11,61% | Bancolombia |
-| 90 días | 11,24% | +0,48 p.p. | 12,18% | Banco de Occidente |
-| 180 días | 11,53% | +0,21 p.p. | 12,83% | Banco Contactar |
-| 360 días | 12,58% | +0,34 p.p. | 13,57% | La Hipotecaria |
-| Más de 360 días | 13,17% | +0,39 p.p. | 14,12% | Corficolombiana |
+| 30 días | 11,19% | +1,63 p.p. | 11,72% | Itaú |
+| 60 días | 11,00% | +1,23 p.p. | 11,62% | Bancolombia |
+| 90 días | 11,29% | +0,60 p.p. | 12,23% | Banco de Occidente |
+| 180 días | 11,53% | +0,19 p.p. | 12,79% | Banco Contactar |
+| 360 días | 12,56% | +0,31 p.p. | 13,57% | La Hipotecaria |
+| Más de 360 días | 13,17% | +0,51 p.p. | 14,12% | Corficolombiana |
 
 ## Crédito de consumo (semana al 2026-12-18)
 
