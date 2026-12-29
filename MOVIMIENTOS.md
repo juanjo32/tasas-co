@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-28 23:42 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-29 15:03 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -14,12 +14,12 @@ _Actualizado: 2026-12-28 23:42 (hora Colombia). Fuente: Superintendencia Financi
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 11,19% | +1,63 p.p. | 11,72% | Itaú |
-| 60 días | 11,00% | +1,23 p.p. | 11,62% | Bancolombia |
-| 90 días | 11,29% | +0,60 p.p. | 12,23% | Banco de Occidente |
-| 180 días | 11,53% | +0,19 p.p. | 12,79% | Banco Contactar |
-| 360 días | 12,56% | +0,31 p.p. | 13,57% | La Hipotecaria |
-| Más de 360 días | 13,17% | +0,51 p.p. | 14,12% | Corficolombiana |
+| 30 días | 11,21% | +1,65 p.p. | 11,78% | Itaú |
+| 60 días | 11,00% | +1,24 p.p. | 11,62% | Bancolombia |
+| 90 días | 11,27% | +0,58 p.p. | 12,21% | Banco de Occidente |
+| 180 días | 11,52% | +0,19 p.p. | 12,79% | Banco Contactar |
+| 360 días | 12,55% | +0,30 p.p. | 13,57% | La Hipotecaria |
+| Más de 360 días | 13,14% | +0,47 p.p. | 14,12% | Corficolombiana |
 
 ## Crédito de consumo (semana al 2026-12-18)
 
