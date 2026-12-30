@@ -1,25 +1,25 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-29 22:40 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-30 18:17 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
-**$3.419,64** el 2026-12-30. Variación en 30 días: -2,25%; en un año: -7,75%. Rango de 52 semanas: $3.048 a $3.798.
+**$3.466,66** el 2026-12-31. Variación en 30 días: -0,83%; en un año: -7,73%. Rango de 52 semanas: $3.048 a $3.798.
 
 ## Tasa de usura (consumo y ordinario)
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-24)
+## CDT: mejores tasas (últimos 7 días al 2026-12-28)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 11,21% | +1,65 p.p. | 11,78% | Itaú |
-| 60 días | 11,00% | +1,24 p.p. | 11,62% | Bancolombia |
-| 90 días | 11,27% | +0,58 p.p. | 12,21% | Banco de Occidente |
-| 180 días | 11,52% | +0,19 p.p. | 12,79% | Banco Contactar |
-| 360 días | 12,55% | +0,30 p.p. | 13,57% | La Hipotecaria |
-| Más de 360 días | 13,14% | +0,47 p.p. | 14,12% | Corficolombiana |
+| 30 días | 11,23% | +1,48 p.p. | 11,78% | Itaú |
+| 60 días | 10,92% | +1,21 p.p. | 11,60% | Bancolombia |
+| 90 días | 11,00% | +0,34 p.p. | 12,19% | Finandina BIC |
+| 180 días | 11,54% | +0,14 p.p. | 12,81% | Banco Contactar |
+| 360 días | 12,51% | +0,28 p.p. | 13,64% | La Hipotecaria |
+| Más de 360 días | 12,90% | −0,03 p.p. | 14,08% | Corficolombiana |
 
 ## Crédito de consumo (semana al 2026-12-18)
 
@@ -46,8 +46,8 @@ _Actualizado: 2026-12-29 22:40 (hora Colombia). Fuente: Superintendencia Financi
 - **Bancolombia**, Vehículo: 13,12% (−3,49 p.p.)
 - **GM Financial Colombia S.A. CF**, Vehículo: 19,85% (−2,25 p.p.)
 - **Banco Serfinanza**, Libranza: 17,34% (−1,92 p.p.)
+- **Banco Caja Social**, CDT 360 días: 10,88% (−1,65 p.p.)
 - **Bancolombia**, Consumo de bajo monto: 58,64% (−1,48 p.p.)
-- **RCI Colombia**, Vehículo: 21,49% (−1,34 p.p.)
 
 ---
 Tasas efectivas anuales promedio ponderadas por monto. Rankings solo con entidades con al menos 0,3% del monto del plazo o producto. No es asesoría financiera.
