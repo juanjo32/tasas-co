@@ -3739,3 +3739,234 @@ fecha,tipo_entidad,codigo_entidad,entidad,plazo_dias,tasa_ea,monto
 2026-12-24,Compañía de financiamiento,4-46,Coltefinanciera,361,13.61,17193307.0
 2026-12-24,Compañía de financiamiento,4-46,Coltefinanciera,60,5.38,4000.0
 2026-12-24,Compañía de financiamiento,4-46,Coltefinanciera,90,11.5,1235339.0
+2026-12-28,Banco,1-1,Banco de Bogotá,120,10.92,2917811.0
+2026-12-28,Banco,1-1,Banco de Bogotá,180,11.43,28998566.0
+2026-12-28,Banco,1-1,Banco de Bogotá,30,10.02,26019176.0
+2026-12-28,Banco,1-1,Banco de Bogotá,360,13.48,87609766.0
+2026-12-28,Banco,1-1,Banco de Bogotá,361,12.76,37609802.0
+2026-12-28,Banco,1-1,Banco de Bogotá,60,9.84,4974398.0
+2026-12-28,Banco,1-1,Banco de Bogotá,90,11.18,37981612.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,120,11.58,3488689.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,180,11.5,7888821.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,30,8.5,588543.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,360,12.9,10071045.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,361,12.26,1388644.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,60,8.68,630100.0
+2026-12-28,Banco,1-12,Banco GNB Sudameris,90,10.64,1439483.0
+2026-12-28,Banco,1-13,BBVA Colombia,120,10.51,3201474.0
+2026-12-28,Banco,1-13,BBVA Colombia,180,11.35,52606773.0
+2026-12-28,Banco,1-13,BBVA Colombia,30,10.45,100000.0
+2026-12-28,Banco,1-13,BBVA Colombia,360,12.41,36357479.0
+2026-12-28,Banco,1-13,BBVA Colombia,361,13.04,5002493.0
+2026-12-28,Banco,1-13,BBVA Colombia,60,9.92,2801094.0
+2026-12-28,Banco,1-13,BBVA Colombia,90,11.43,79878649.64
+2026-12-28,Banco,1-2,Banco Popular,120,10.47,2385577.84
+2026-12-28,Banco,1-2,Banco Popular,180,10.8,14407765.34
+2026-12-28,Banco,1-2,Banco Popular,30,6.43,1012877.57
+2026-12-28,Banco,1-2,Banco Popular,360,11.83,9562507.11
+2026-12-28,Banco,1-2,Banco Popular,361,12.05,1788718.34
+2026-12-28,Banco,1-2,Banco Popular,60,9.83,1822013.41
+2026-12-28,Banco,1-2,Banco Popular,90,11.22,37891101.88
+2026-12-28,Banco,1-23,Banco de Occidente,120,12.35,10743134.77
+2026-12-28,Banco,1-23,Banco de Occidente,180,12.24,42955280.78
+2026-12-28,Banco,1-23,Banco de Occidente,30,2.4,3150373.51
+2026-12-28,Banco,1-23,Banco de Occidente,360,13.03,43855672.83
+2026-12-28,Banco,1-23,Banco de Occidente,361,12.81,2663382.73
+2026-12-28,Banco,1-23,Banco de Occidente,60,4.37,40157.5
+2026-12-28,Banco,1-23,Banco de Occidente,90,11.89,44804066.89
+2026-12-28,Banco,1-30,Banco Caja Social,120,9.0,27482081.37
+2026-12-28,Banco,1-30,Banco Caja Social,180,8.6,36539116.13
+2026-12-28,Banco,1-30,Banco Caja Social,30,0.98,159239.0
+2026-12-28,Banco,1-30,Banco Caja Social,360,10.86,14581823.01
+2026-12-28,Banco,1-30,Banco Caja Social,361,11.73,4349096.16
+2026-12-28,Banco,1-30,Banco Caja Social,60,0.69,929194.14
+2026-12-28,Banco,1-30,Banco Caja Social,90,7.7,34741468.88
+2026-12-28,Banco,1-39,Banco Davivienda,120,10.73,36719686.65
+2026-12-28,Banco,1-39,Banco Davivienda,180,11.32,41273421.79
+2026-12-28,Banco,1-39,Banco Davivienda,30,9.4,39732198.75
+2026-12-28,Banco,1-39,Banco Davivienda,360,10.09,72862907.0
+2026-12-28,Banco,1-39,Banco Davivienda,361,10.24,34390749.2
+2026-12-28,Banco,1-39,Banco Davivienda,60,9.02,13272931.42
+2026-12-28,Banco,1-39,Banco Davivienda,90,10.36,109491630.93
+2026-12-28,Banco,1-43,Banco Agrario de Colombia,120,10.18,1211079.0
+2026-12-28,Banco,1-43,Banco Agrario de Colombia,180,10.44,4169921.0
+2026-12-28,Banco,1-43,Banco Agrario de Colombia,30,0.5,150002.0
+2026-12-28,Banco,1-43,Banco Agrario de Colombia,360,10.74,673676.0
+2026-12-28,Banco,1-43,Banco Agrario de Colombia,361,10.78,539208.0
+2026-12-28,Banco,1-49,AV Villas,120,8.89,13418784.0
+2026-12-28,Banco,1-49,AV Villas,180,9.68,10586746.0
+2026-12-28,Banco,1-49,AV Villas,360,11.71,45400075.0
+2026-12-28,Banco,1-49,AV Villas,361,11.73,2215807.0
+2026-12-28,Banco,1-49,AV Villas,90,8.15,25442787.0
+2026-12-28,Banco,1-51,Banco Credifinanciera,120,12.02,4466881.63
+2026-12-28,Banco,1-51,Banco Credifinanciera,180,12.0,3046632.53
+2026-12-28,Banco,1-51,Banco Credifinanciera,30,2.2,696122.86
+2026-12-28,Banco,1-51,Banco Credifinanciera,360,13.24,7264873.16
+2026-12-28,Banco,1-51,Banco Credifinanciera,361,13.31,1788260.49
+2026-12-28,Banco,1-52,Bancamía,120,11.47,425409.19
+2026-12-28,Banco,1-52,Bancamía,180,12.28,2604982.93
+2026-12-28,Banco,1-52,Bancamía,30,1.07,750.0
+2026-12-28,Banco,1-52,Bancamía,360,13.22,6188185.4
+2026-12-28,Banco,1-52,Bancamía,361,13.09,3274715.47
+2026-12-28,Banco,1-52,Bancamía,90,10.98,27692.12
+2026-12-28,Banco,1-53,Banco W,120,11.38,306490.31
+2026-12-28,Banco,1-53,Banco W,180,12.19,902670.11
+2026-12-28,Banco,1-53,Banco W,30,9.13,123149.63
+2026-12-28,Banco,1-53,Banco W,360,13.14,3897512.49
+2026-12-28,Banco,1-53,Banco W,361,12.38,376082.13
+2026-12-28,Banco,1-53,Banco W,90,11.74,176000.0
+2026-12-28,Banco,1-54,Bancoomeva,120,10.8,249377.21
+2026-12-28,Banco,1-54,Bancoomeva,180,10.17,643035.4
+2026-12-28,Banco,1-54,Bancoomeva,30,1.2,50000.0
+2026-12-28,Banco,1-54,Bancoomeva,360,12.32,335797.96
+2026-12-28,Banco,1-54,Bancoomeva,361,11.5,100000.0
+2026-12-28,Banco,1-55,Finandina BIC,120,12.27,1454194.65
+2026-12-28,Banco,1-55,Finandina BIC,180,12.3,11045468.43
+2026-12-28,Banco,1-55,Finandina BIC,30,4.75,341807.56
+2026-12-28,Banco,1-55,Finandina BIC,360,12.89,18725204.78
+2026-12-28,Banco,1-55,Finandina BIC,361,11.38,112719.52
+2026-12-28,Banco,1-55,Finandina BIC,90,12.44,6823111.82
+2026-12-28,Banco,1-56,Banco Falabella,120,11.58,70000.0
+2026-12-28,Banco,1-56,Banco Falabella,180,11.47,4726275.91
+2026-12-28,Banco,1-56,Banco Falabella,30,0.7,333280.78
+2026-12-28,Banco,1-56,Banco Falabella,360,11.89,3681471.86
+2026-12-28,Banco,1-56,Banco Falabella,361,11.77,2065680.63
+2026-12-28,Banco,1-56,Banco Falabella,90,11.01,3491798.39
+2026-12-28,Banco,1-57,Banco Pichincha,120,7.56,40440.91
+2026-12-28,Banco,1-57,Banco Pichincha,180,11.99,8550844.06
+2026-12-28,Banco,1-57,Banco Pichincha,360,13.26,8312878.13
+2026-12-28,Banco,1-57,Banco Pichincha,361,13.33,2836321.27
+2026-12-28,Banco,1-57,Banco Pichincha,60,1.25,90000.0
+2026-12-28,Banco,1-57,Banco Pichincha,90,8.0,254547.62
+2026-12-28,Banco,1-58,Coopcentral,120,8.58,189463.0
+2026-12-28,Banco,1-58,Coopcentral,180,6.89,4001.0
+2026-12-28,Banco,1-58,Coopcentral,30,9.0,57071.0
+2026-12-28,Banco,1-58,Coopcentral,360,8.11,9106.0
+2026-12-28,Banco,1-58,Coopcentral,90,10.79,14803675.0
+2026-12-28,Banco,1-59,Banco Santander,180,11.0,1908231.42
+2026-12-28,Banco,1-59,Banco Santander,360,12.3,388171.37
+2026-12-28,Banco,1-59,Banco Santander,361,12.37,100952.2
+2026-12-28,Banco,1-6,Itaú,180,12.23,1200000.0
+2026-12-28,Banco,1-6,Itaú,360,12.87,61900000.0
+2026-12-28,Banco,1-6,Itaú,361,13.07,4100000.0
+2026-12-28,Banco,1-6,Itaú,90,12.07,350000.0
+2026-12-28,Banco,1-60,Banco Mundo Mujer,120,10.84,3715535.78
+2026-12-28,Banco,1-60,Banco Mundo Mujer,180,10.81,6259619.29
+2026-12-28,Banco,1-60,Banco Mundo Mujer,30,5.26,1704584.29
+2026-12-28,Banco,1-60,Banco Mundo Mujer,360,12.93,5495010.5
+2026-12-28,Banco,1-60,Banco Mundo Mujer,361,12.36,11536595.2
+2026-12-28,Banco,1-60,Banco Mundo Mujer,60,6.22,109916.26
+2026-12-28,Banco,1-62,Mibanco,120,12.06,1108796.72
+2026-12-28,Banco,1-62,Mibanco,180,12.65,4564591.02
+2026-12-28,Banco,1-62,Mibanco,30,2.4,136191.59
+2026-12-28,Banco,1-62,Mibanco,360,12.96,4394811.12
+2026-12-28,Banco,1-62,Mibanco,361,13.09,841048.85
+2026-12-28,Banco,1-62,Mibanco,90,12.09,9000.0
+2026-12-28,Banco,1-63,Banco Serfinanza,120,11.96,9109759.4
+2026-12-28,Banco,1-63,Banco Serfinanza,180,11.68,4601526.13
+2026-12-28,Banco,1-63,Banco Serfinanza,30,5.22,178800.0
+2026-12-28,Banco,1-63,Banco Serfinanza,360,12.45,2180568.61
+2026-12-28,Banco,1-63,Banco Serfinanza,361,12.8,249157.77
+2026-12-28,Banco,1-63,Banco Serfinanza,60,5.0,10514.23
+2026-12-28,Banco,1-63,Banco Serfinanza,90,11.0,467997.58
+2026-12-28,Banco,1-65,Lulo Bank,120,11.5,753850.89
+2026-12-28,Banco,1-65,Lulo Bank,180,12.0,1942307.4
+2026-12-28,Banco,1-65,Lulo Bank,360,13.0,2224727.28
+2026-12-28,Banco,1-65,Lulo Bank,361,13.1,370912.85
+2026-12-28,Banco,1-65,Lulo Bank,90,11.0,1357337.32
+2026-12-28,Banco,1-67,Banco Unión,180,11.29,872450.71
+2026-12-28,Banco,1-67,Banco Unión,30,0.05,190401.62
+2026-12-28,Banco,1-67,Banco Unión,360,11.43,206979.55
+2026-12-28,Banco,1-67,Banco Unión,361,12.3,3088068.32
+2026-12-28,Banco,1-67,Banco Unión,90,10.93,918999.06
+2026-12-28,Banco,1-68,Banco Contactar,120,11.0,138233.81
+2026-12-28,Banco,1-68,Banco Contactar,180,12.79,1560180.45
+2026-12-28,Banco,1-68,Banco Contactar,360,13.28,1355195.83
+2026-12-28,Banco,1-68,Banco Contactar,361,13.32,679497.72
+2026-12-28,Banco,1-68,Banco Contactar,90,11.79,1439592.9
+2026-12-28,Banco,1-7,Bancolombia,120,12.01,153007622.62
+2026-12-28,Banco,1-7,Bancolombia,180,11.76,332970787.54
+2026-12-28,Banco,1-7,Bancolombia,30,11.51,537710440.44
+2026-12-28,Banco,1-7,Bancolombia,360,12.3,116202179.61
+2026-12-28,Banco,1-7,Bancolombia,361,12.64,61832522.79
+2026-12-28,Banco,1-7,Bancolombia,60,11.61,105466824.72
+2026-12-28,Banco,1-7,Bancolombia,90,11.3,272206788.75
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,120,8.45,40004.0
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,180,9.55,3043150.0
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,30,7.51,293783.0
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,360,10.63,1337599.0
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,361,9.0,83707.0
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,60,0.5,50040.0
+2026-12-28,Cooperativa financiera,32-1,Cooperativa Financiera de Antioquia,90,8.5,2495850.0
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,120,10.05,1756194.95
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,180,10.46,4540787.35
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,30,5.76,2236859.19
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,360,12.15,6603540.86
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,361,9.6,687621.45
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,60,6.51,135029.83
+2026-12-28,Cooperativa financiera,32-2,Cooperativa Financiera JFK,90,11.63,6970986.82
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,120,8.08,537980.0
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,180,8.04,2511481.0
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,30,0.5,280943.0
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,360,9.86,2186912.0
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,361,10.92,531690.0
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,60,0.5,3000.0
+2026-12-28,Cooperativa financiera,32-4,Cotrafa,90,8.12,2741033.0
+2026-12-28,Cooperativa financiera,32-5,Confiar,120,12.59,5826814.71
+2026-12-28,Cooperativa financiera,32-5,Confiar,180,9.34,1720148.71
+2026-12-28,Cooperativa financiera,32-5,Confiar,30,5.86,802077.07
+2026-12-28,Cooperativa financiera,32-5,Confiar,360,9.21,1804031.85
+2026-12-28,Cooperativa financiera,32-5,Confiar,60,7.67,350632.13
+2026-12-28,Cooperativa financiera,32-5,Confiar,90,10.82,2650918.06
+2026-12-28,Compañía de financiamiento,4-108,Iris CF,120,11.17,734664.31
+2026-12-28,Compañía de financiamiento,4-108,Iris CF,180,11.47,206723.61
+2026-12-28,Compañía de financiamiento,4-108,Iris CF,30,1.0,38500.33
+2026-12-28,Compañía de financiamiento,4-108,Iris CF,360,12.83,2366157.4
+2026-12-28,Compañía de financiamiento,4-108,Iris CF,361,12.69,473674.74
+2026-12-28,Compañía de financiamiento,4-108,Iris CF,90,10.4,184037.77
+2026-12-28,Compañía de financiamiento,4-117,Credifamilia,120,11.43,31164.23
+2026-12-28,Compañía de financiamiento,4-117,Credifamilia,180,12.43,272862.43
+2026-12-28,Compañía de financiamiento,4-117,Credifamilia,360,13.34,716853.21
+2026-12-28,Compañía de financiamiento,4-117,Credifamilia,361,13.0,22743.01
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,120,9.64,63335.83
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,180,11.98,504546.68
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,30,0.7,146588.87
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,360,12.35,660089.6
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,361,12.37,65624.32
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,60,1.46,2956.01
+2026-12-28,Compañía de financiamiento,4-118,Crezcamos,90,11.05,1149685.99
+2026-12-28,Compañía de financiamiento,4-121,Financiera Juriscoop CF,120,8.77,39362.98
+2026-12-28,Compañía de financiamiento,4-121,Financiera Juriscoop CF,180,10.98,2547313.78
+2026-12-28,Compañía de financiamiento,4-121,Financiera Juriscoop CF,360,7.29,691108.19
+2026-12-28,Compañía de financiamiento,4-121,Financiera Juriscoop CF,361,10.65,7401.13
+2026-12-28,Compañía de financiamiento,4-121,Financiera Juriscoop CF,90,10.89,2395694.31
+2026-12-28,Compañía de financiamiento,4-127,"Bold C.F. , Bold CF",180,11.25,208063.32
+2026-12-28,Compañía de financiamiento,4-127,"Bold C.F. , Bold CF",30,10.0,84138.74
+2026-12-28,Compañía de financiamiento,4-127,"Bold C.F. , Bold CF",361,12.5,1398267.25
+2026-12-28,Compañía de financiamiento,4-127,"Bold C.F. , Bold CF",90,10.75,821971.45
+2026-12-28,Compañía de financiamiento,4-128,Nu COLOMBIA CF,120,10.0,7668841.72
+2026-12-28,Compañía de financiamiento,4-128,Nu COLOMBIA CF,180,10.6,5588503.24
+2026-12-28,Compañía de financiamiento,4-128,Nu COLOMBIA CF,360,11.1,2445334.47
+2026-12-28,Compañía de financiamiento,4-128,Nu COLOMBIA CF,361,11.8,12942892.3
+2026-12-28,Compañía de financiamiento,4-128,Nu COLOMBIA CF,60,9.45,7239577.03
+2026-12-28,Compañía de financiamiento,4-128,Nu COLOMBIA CF,90,9.9,11486061.37
+2026-12-28,Compañía de financiamiento,4-129,Koa CF,120,11.6,26246.33
+2026-12-28,Compañía de financiamiento,4-129,Koa CF,180,8.61,34582.68
+2026-12-28,Compañía de financiamiento,4-129,Koa CF,360,13.33,877596.04
+2026-12-28,Compañía de financiamiento,4-129,Koa CF,361,13.42,589696.89
+2026-12-28,Compañía de financiamiento,4-129,Koa CF,90,11.16,133439.97
+2026-12-28,Compañía de financiamiento,4-132,"Plata, Plata CF",180,11.0,2337.0
+2026-12-28,Compañía de financiamiento,4-132,"Plata, Plata CF",30,8.5,2655.0
+2026-12-28,Compañía de financiamiento,4-132,"Plata, Plata CF",361,11.5,11064.0
+2026-12-28,Compañía de financiamiento,4-132,"Plata, Plata CF",60,8.5,2500.0
+2026-12-28,Compañía de financiamiento,4-132,"Plata, Plata CF",90,10.0,6863.0
+2026-12-28,Compañía de financiamiento,4-26,Tuya,120,12.58,106200.92
+2026-12-28,Compañía de financiamiento,4-26,Tuya,180,12.76,5857567.04
+2026-12-28,Compañía de financiamiento,4-26,Tuya,360,13.39,6223837.62
+2026-12-28,Compañía de financiamiento,4-26,Tuya,361,13.11,48372.53
+2026-12-28,Compañía de financiamiento,4-46,Coltefinanciera,120,11.34,1685026.0
+2026-12-28,Compañía de financiamiento,4-46,Coltefinanciera,180,11.76,5881393.0
+2026-12-28,Compañía de financiamiento,4-46,Coltefinanciera,30,6.51,1254720.0
+2026-12-28,Compañía de financiamiento,4-46,Coltefinanciera,360,11.91,1120879.0
+2026-12-28,Compañía de financiamiento,4-46,Coltefinanciera,361,13.48,15112324.0
+2026-12-28,Compañía de financiamiento,4-46,Coltefinanciera,60,5.17,50000.0
