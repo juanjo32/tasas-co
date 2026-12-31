@@ -1,6 +1,6 @@
 # Movimientos de tasas en Colombia
 
-_Actualizado: 2026-12-30 22:45 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
+_Actualizado: 2026-12-31 14:53 (hora Colombia). Fuente: Superintendencia Financiera vía datos.gov.co._
 
 ## TRM
 
@@ -10,16 +10,16 @@ _Actualizado: 2026-12-30 22:45 (hora Colombia). Fuente: Superintendencia Financi
 
 **29,27% E.A.** vigente desde 2026-12-01 (interés bancario corriente 19,51%).
 
-## CDT: mejores tasas (últimos 7 días al 2026-12-28)
+## CDT: mejores tasas (últimos 7 días al 2026-12-29)
 
 | Plazo | Promedio del sistema | Cambio 4 sem. | Mejor tasa | Entidad |
 |---|---|---|---|---|
-| 30 días | 11,23% | +1,48 p.p. | 11,78% | Itaú |
-| 60 días | 10,92% | +1,21 p.p. | 11,60% | Bancolombia |
-| 90 días | 11,00% | +0,34 p.p. | 12,19% | Finandina BIC |
-| 180 días | 11,54% | +0,14 p.p. | 12,81% | Banco Contactar |
-| 360 días | 12,51% | +0,28 p.p. | 13,64% | La Hipotecaria |
-| Más de 360 días | 12,90% | −0,03 p.p. | 14,08% | Corficolombiana |
+| 30 días | 10,99% | +1,21 p.p. | 11,53% | Bancolombia |
+| 60 días | 11,21% | +1,62 p.p. | 11,73% | Banco de Bogotá |
+| 90 días | 11,23% | +0,45 p.p. | 12,24% | Finandina BIC |
+| 180 días | 11,50% | +0,16 p.p. | 12,75% | Banco Contactar |
+| 360 días | 12,44% | −0,07 p.p. | 13,46% | Banco Contactar |
+| Más de 360 días | 12,79% | −0,30 p.p. | 14,00% | La Hipotecaria |
 
 ## Crédito de consumo (semana al 2026-12-18)
 
@@ -46,7 +46,7 @@ _Actualizado: 2026-12-30 22:45 (hora Colombia). Fuente: Superintendencia Financi
 - **Bancolombia**, Vehículo: 13,12% (−3,49 p.p.)
 - **GM Financial Colombia S.A. CF**, Vehículo: 19,85% (−2,25 p.p.)
 - **Banco Serfinanza**, Libranza: 17,34% (−1,92 p.p.)
-- **Banco Caja Social**, CDT 360 días: 10,88% (−1,65 p.p.)
+- **Banco Caja Social**, CDT 360 días: 10,89% (−1,60 p.p.)
 - **Bancolombia**, Consumo de bajo monto: 58,64% (−1,48 p.p.)
 
 ---
